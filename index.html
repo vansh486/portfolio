@@ -96,9 +96,9 @@
           </div>
 
           <div class="hero-metrics">
-            <article class="metric-card reveal" data-counter data-target="3" data-suffix="+">
+            <article class="metric-card reveal" data-counter data-target="4" data-suffix="+">
               <span class="metric-value">0</span>
-              <span class="metric-label">Resume projects</span>
+              <span class="metric-label">Featured projects</span>
             </article>
             <article class="metric-card reveal" data-counter data-target="1">
               <span class="metric-value">0</span>
@@ -208,6 +208,9 @@
             <div class="skill-list">
               <span>Deep Learning</span>
               <span>Neural Networks</span>
+              <span>PyTorch</span>
+              <span>OpenCV</span>
+              <span>MediaPipe</span>
               <span>Data Preprocessing</span>
               <span>NLP</span>
               <span>Computer Vision</span>
@@ -243,6 +246,8 @@
               <span>Docker</span>
               <span>PostgreSQL</span>
               <span>Flutter</span>
+              <span>FastAPI</span>
+              <span>React</span>
               <span>HTML/CSS/JavaScript</span>
             </div>
           </article>
@@ -283,10 +288,29 @@
       <section class="section container" id="projects">
         <div class="section-heading reveal">
           <p class="eyebrow">Projects</p>
-          <h2>Projects highlighted in my resume.</h2>
+          <h2>Selected projects across AI, data, and civic tech.</h2>
         </div>
 
         <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-card__meta">
+              <span class="status-pill">Computer Vision &amp; AI</span>
+              <span>Real-time prototype</span>
+            </div>
+            <h3>AI-Based Sign Language Translator</h3>
+            <p>
+              Built a real-time web prototype that translates isolated Indian Sign Language (ISL) gestures into English text and speech. MediaPipe Holistic extracts 258 landmarks across 75 pose and hand nodes for a hybrid ST-GCN + Transformer model. It achieved <strong>80.00% test accuracy (79.81% macro-F1)</strong> on a custom 5-class dataset and <strong>89.53% (85.75% macro-F1)</strong> on INCLUDE-50. Exploring continuous signing with CTC and bidirectional speech-to-sign avatars next.
+            </p>
+            <ul class="tag-list" aria-label="AI-based sign language translator technologies">
+              <li>Python</li>
+              <li>PyTorch</li>
+              <li>OpenCV</li>
+              <li>MediaPipe</li>
+              <li>FastAPI</li>
+              <li>React</li>
+            </ul>
+          </article>
+
           <article class="project-card reveal">
             <div class="project-card__meta">
               <span class="status-pill">Data Engineering</span>
